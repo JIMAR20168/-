@@ -1,0 +1,25 @@
+body {
+    font-family: sans-serif;
+}
+
+
+h1{
+    color:FireBrick ;
+    background-color:Black ;
+    text-align: center;
+    border: 5px dashed FireBrick;
+}
+
+.one
+{
+    border:5px groove gold;
+    background-color:SaddleBrown;
+    color: gold;
+    text-align: center;
+}
+
+.cake{
+border: 7px inset Navy;
+background-color: LightSeaGreen;
+
+}
