@@ -1,0 +1,12 @@
+body {
+    font-family: sans-serif;
+    height: 100px;
+}
+
+h1{
+border: 9px double  GoldenRod;
+background-color: Khaki;
+text-align: center;
+
+
+}
